@@ -1,29 +1,388 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="رحلة تفاعلية للتعرف على مواقع وأدوات الذكاء الاصطناعي واختيار المناسب منها.">
-<title>رحلة بين مواقع الذكاء الاصطناعي</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>دليل المتدرب التفاعلي</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Readex+Pro:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
-@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap');
-:root{--ink:#172b3a;--muted:#637686;--teal:#087e79;--mint:#dff4ec;--gold:#f2c46d;--paper:#f7f8f3;--white:#fff;--line:#dce6df;--shadow:0 18px 48px #173b3214}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:'IBM Plex Sans Arabic',Tahoma,sans-serif;line-height:1.8}button,a{font:inherit}.top{position:sticky;top:0;background:#f7f8f3eF;backdrop-filter:blur(12px);border-bottom:1px solid var(--line);z-index:5}.topin{max-width:1120px;margin:auto;padding:12px 22px;display:flex;align-items:center;gap:22px}.brand{font-weight:700;white-space:nowrap}.brand span{color:var(--teal)}.progressbox{flex:1}.progress-label{font-size:12px;color:var(--muted);display:flex;justify-content:space-between}.track{height:7px;border-radius:9px;background:#e1e9e4;overflow:hidden}.fill{height:100%;width:0;background:linear-gradient(90deg,var(--teal),#4db19b);transition:width .5s}.hero{max-width:1120px;margin:auto;padding:56px 22px 30px;display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:center}.eyebrow{color:var(--teal);font-weight:700;font-size:14px}.hero h1{font-size:clamp(34px,5vw,58px);line-height:1.25;margin:12px 0}.hero p{color:var(--muted);font-size:18px;max-width:620px}.start{border:0;border-radius:14px;background:var(--teal);color:white;padding:13px 24px;cursor:pointer;font-weight:700;box-shadow:0 9px 20px #087e7930}.start:hover,.next:hover{transform:translateY(-2px)}.art{min-height:280px;border-radius:28px;background:linear-gradient(140deg,#e3f3e9,#d4e9e9);position:relative;overflow:hidden;display:grid;place-items:center}.sun{width:140px;height:140px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 22px #f2c46d33,0 0 0 48px #f2c46d1a}.path{position:absolute;width:92%;height:100px;border:3px dashed #428e8277;border-color:#428e8277 transparent transparent transparent;border-radius:50%;transform:rotate(-11deg);top:57%}.pin{position:absolute;font-size:34px}.p1{top:24%;right:15%}.p2{bottom:18%;left:16%}.p3{top:19%;left:23%}.intro{max-width:1120px;margin:0 auto;padding:10px 22px 22px;color:var(--muted)}.layout{max-width:1120px;margin:auto;padding:0 22px 70px;display:grid;grid-template-columns:245px 1fr;gap:28px}.side{position:sticky;top:88px;align-self:start;background:white;border:1px solid var(--line);border-radius:18px;padding:15px;box-shadow:var(--shadow)}.side h3{font-size:14px;margin:2px 8px 10px}.stop{display:flex;align-items:center;gap:10px;width:100%;text-align:right;border:0;background:transparent;padding:10px;border-radius:12px;color:var(--muted);cursor:pointer}.stop:hover,.stop.active{background:var(--mint);color:var(--teal);font-weight:700}.num{width:27px;height:27px;display:grid;place-items:center;border-radius:50%;background:#edf2ef;font-size:13px}.stop.active .num{background:var(--teal);color:#fff}.content{min-width:0}.station{display:none;background:white;border:1px solid var(--line);border-radius:24px;padding:clamp(22px,4vw,42px);box-shadow:var(--shadow);animation:rise .45s ease}.station.active{display:block}@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}.kicker{font-size:13px;color:var(--teal);font-weight:700}.station h2{font-size:clamp(26px,4vw,38px);margin:5px 0 4px;line-height:1.4}.lead{color:var(--muted);margin:0 0 22px}.tip{background:#f0f7f2;border-right:4px solid var(--teal);padding:14px 17px;border-radius:8px;margin:18px 0;color:#31544e}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}.card{border:1px solid var(--line);border-radius:17px;padding:18px;background:#fff;display:flex;flex-direction:column;min-height:225px;transition:.2s}.card:hover{transform:translateY(-3px);box-shadow:0 12px 24px #173b3212}.icon{font-size:27px}.card h3{margin:6px 0 2px;font-size:19px}.card p{font-size:14px;color:var(--muted);margin:2px 0 14px}.tag{font-size:12px;color:#367a70;background:#e8f5ee;border-radius:30px;padding:3px 10px;align-self:flex-start;margin-top:auto}.visit{display:inline-block;text-decoration:none;color:var(--teal);font-weight:700;margin-top:13px;font-size:14px}.visit:hover{text-decoration:underline}.navrow{display:flex;justify-content:space-between;gap:12px;margin-top:25px}.next,.prev{border-radius:12px;padding:10px 17px;cursor:pointer;font-weight:700}.next{border:0;background:var(--teal);color:white;transition:.2s}.prev{border:1px solid var(--line);background:#fff;color:var(--ink)}.prev:disabled{opacity:.4;cursor:default}.quiz{background:#f7faf7;border:1px solid var(--line);padding:20px;border-radius:17px}.quiz h3{margin-top:0}.choices{display:grid;gap:9px}.choice{border:1px solid var(--line);background:#fff;text-align:right;padding:11px 14px;border-radius:11px;cursor:pointer}.choice:hover{border-color:var(--teal)}.choice.correct{border-color:#29966c;background:#e8f7ef}.choice.wrong{border-color:#d67c72;background:#fff0ee}.feedback{font-weight:700;min-height:30px;color:var(--teal);margin:10px 0 0}.finish{display:none;text-align:center;padding:20px}.finish.show{display:block}.finish .medal{font-size:54px}.foot{color:var(--muted);font-size:12px;margin-top:18px}.small{font-size:13px;color:var(--muted)}@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:35px}.art{min-height:190px;grid-row:1}.layout{grid-template-columns:1fr}.side{position:relative;top:auto;display:flex;overflow:auto;gap:4px;padding:8px}.side h3{display:none}.stop{white-space:nowrap;width:auto;padding:8px}.topin{padding:10px 14px}.brand{font-size:14px}.station{padding:22px}.intro{padding-bottom:12px}}
+/* VOICE: دافئ ومهني، مرشد عمل لا كتيّب نظري
+   IDEA: خريطة خط مترو، ست محطات يمر بها المعلم ويختمها
+   PICTURE: شريط المحطات في الأعلى يمتلئ كلما أنهى المتدرب محطة
+   COLOUR and TYPE: أبيض، حبر داكن، أزرق بترولي عميق مهيمن، مرجاني للتنبيه؛ Readex Pro للعناوين وIBM Plex Sans Arabic للمتن
+   LAYOUT: عمود قراءة واحد 860px، أدوات العمل داخل بطاقات بيضاء على أرضية خفيفة */
+:root{color-scheme:light dark;
+--bg:light-dark(#f6f7f8,#0f1417);--card:light-dark(#fff,#172025);--ink:light-dark(#14202a,#e8eef1);
+--mut:light-dark(#5a6872,#9aabb5);--line:light-dark(#dfe4e8,#2a363d);--main:light-dark(#0d5c6b,#4fb3c4);
+--mainbg:light-dark(#0d5c6b,#0a3a44);--soft:light-dark(#e6f1f3,#12313a);--acc:#ff5a36;--ok:light-dark(#1d7a4c,#5fd39a);--warn:light-dark(#b54a12,#ff9a6b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.75 "IBM Plex Sans Arabic",Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Readex Pro","IBM Plex Sans Arabic",sans-serif;line-height:1.25;text-wrap:balance;margin:0 0 .4em}
+h1{font-size:clamp(30px,5vw,46px)}h2{font-size:clamp(24px,3.4vw,32px)}h3{font-size:19px;margin-top:1.2em}
+p{margin:.4em 0 .8em}a{color:var(--main)}
+.hero{background:var(--mainbg);color:#fff;padding:clamp(28px,5vw,56px) max(5vw,16px) 30px}
+.hero .wrap{max-width:1080px;margin:auto}
+.meta{opacity:.85;font-size:15px;margin-bottom:22px}
+.motto{font-family:"Readex Pro";font-size:18px;color:#ffd2c6;margin:6px 0 26px}
+.route{position:relative;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;padding-top:6px}
+.route:before{content:"";position:absolute;top:30px;inset-inline:8%;height:6px;background:rgba(255,255,255,.22);border-radius:3px}
+.route .bar{position:absolute;top:30px;inset-inline-start:8%;height:6px;background:var(--acc);border-radius:3px;transition:width .5s}
+.stop{position:relative;background:none;border:0;color:#fff;font:inherit;cursor:pointer;text-align:center;padding:0;min-height:44px}
+.stop i{display:grid;place-items:center;width:52px;height:52px;margin:0 auto 6px;border-radius:50%;background:#fff;color:var(--mainbg);font:700 20px "Readex Pro";font-style:normal;border:4px solid rgba(255,255,255,.35);transition:.3s}
+.stop.done i{background:var(--acc);color:#fff;border-color:#ffd2c6}
+.stop b{display:block;font-weight:600;font-size:14.5px;line-height:1.35}.stop small{opacity:.75;font-size:13px}
+.stop:focus-visible{outline:3px solid #ffd2c6;outline-offset:4px;border-radius:8px}
+.prog{margin-top:18px;font-size:15px}
+nav.jump{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line);display:flex;gap:4px;overflow-x:auto;padding:8px max(5vw,16px)}
+nav.jump a{flex:none;text-decoration:none;color:var(--ink);font-size:14.5px;padding:8px 12px;border-radius:20px}
+nav.jump a:hover{background:var(--soft)}
+main{max-width:880px;margin:auto;padding:0 16px 80px}
+section{padding-top:48px}
+.tag{display:inline-block;background:var(--soft);color:var(--main);font-weight:600;font-size:14px;border-radius:20px;padding:2px 12px;margin-bottom:8px}
+.goal{border-inline-start:4px solid var(--main);padding:6px 14px;background:var(--card);border-radius:4px;margin:10px 0 18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:clamp(16px,3vw,26px);margin:16px 0}
+.card.task{border:2px solid var(--main)}
+.card.task>h3:first-child{margin-top:0;color:var(--main)}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.mini{background:var(--soft);border-radius:10px;padding:14px}.mini b{display:block;font-family:"Readex Pro";margin-bottom:4px}
+.warn{background:light-dark(#fff1ec,#3a1d14);border-radius:10px;padding:12px 16px;color:var(--ink)}
+.warn b{color:var(--warn)}
+label{display:block;font-weight:500;font-size:15px;margin:12px 0 4px}
+input[type=text],input[type=number],select,textarea{width:100%;font:16px/1.6 inherit;font-family:inherit;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:8px;padding:10px 12px;min-height:44px}
+textarea{min-height:76px;resize:vertical}
+input:focus,select:focus,textarea:focus,button:focus-visible{outline:3px solid color-mix(in srgb,var(--main) 45%,transparent);outline-offset:1px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0 14px}
+.b{font:600 15.5px "IBM Plex Sans Arabic",sans-serif;min-height:44px;padding:8px 18px;border-radius:8px;border:0;background:var(--main);color:#fff;cursor:pointer}
+.b.ghost{background:transparent;color:var(--main);border:1.5px solid var(--main)}
+.b.acc{background:var(--acc)}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:12px}
+pre.pr{white-space:pre-wrap;background:var(--bg);border:1px dashed var(--line);border-radius:10px;padding:14px;font:15px/1.8 inherit;font-family:inherit;margin:8px 0;overflow-wrap:anywhere}
+.cp{display:flex;gap:10px;align-items:flex-start;justify-content:space-between;border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:8px 0}
+.cp p{margin:0}.cp button{flex:none;min-height:40px;padding:6px 14px}
+table{width:100%;border-collapse:collapse;font-size:15.5px}
+th,td{border-bottom:1px solid var(--line);padding:10px 8px;text-align:start;vertical-align:top}
+th{font-family:"Readex Pro";font-weight:600;font-size:14.5px;color:var(--mut)}
+.opt{display:flex;gap:6px;flex-wrap:wrap}
+.opt label{margin:0;display:inline-flex;align-items:center;gap:6px;border:1.5px solid var(--line);border-radius:20px;padding:6px 12px;cursor:pointer;font-weight:500;min-height:40px}
+.opt input{accent-color:var(--main);width:18px;height:18px}
+.opt label:has(input:checked){border-color:var(--main);background:var(--soft)}
+details{border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:10px 0;background:var(--card)}
+summary{cursor:pointer;font-weight:600;color:var(--main);min-height:28px}
+.done-btn{margin-top:20px}
+.score{font:600 18px "Readex Pro";margin:12px 0 4px}
+.meter{height:10px;background:var(--line);border-radius:5px;overflow:hidden}.meter span{display:block;height:100%;background:var(--ok);transition:width .4s}
+.wall{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#f4f4f4;margin-top:14px}
+.wall iframe{width:100%;height:608px;border:0;display:block}
+ol.steps{padding-inline-start:22px}ol.steps li{margin-bottom:6px}
+.crit{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 16px;align-items:center;border-bottom:1px solid var(--line);padding:14px 0}
+.crit .cd{color:var(--mut);font-size:15px}.crit .ev{grid-column:1/-1}
+@media(max-width:600px){.crit{grid-template-columns:minmax(0,1fr)}}
+.ov{position:fixed;inset:0;background:rgba(8,14,18,.82);z-index:30;display:grid;place-items:center;padding:16px;overflow:auto}
+.ov .box{background:var(--card);border-radius:14px;padding:18px;max-width:760px;width:100%}
+.ov img{width:100%;height:auto;border:1px solid var(--line);border-radius:8px;display:block}
+.ov p{font-size:14.5px;color:var(--mut)}
+.toast{position:fixed;bottom:22px;inset-inline-start:50%;transform:translateX(50%);background:var(--ink);color:var(--bg);padding:10px 20px;border-radius:24px;font-weight:600;opacity:0;pointer-events:none;transition:.25s;z-index:20}
+.toast.on{opacity:1}
+footer{text-align:center;color:var(--mut);font-size:14px;padding:30px 16px}
+@media(max-width:600px){.route{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:16px}.route:before,.route .bar{display:none}.stop i{width:46px;height:46px}
+table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;color:var(--mut);font-size:13px}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
-<header class="top"><div class="topin"><div class="brand">🧭 <span>دليل المستكشف</span></div><div class="progressbox"><div class="progress-label"><span id="progressText">بداية الرحلة</span><span id="progressNum">0%</span></div><div class="track"><div class="fill" id="fill"></div></div></div></div></header>
-<section class="hero"><div><div class="eyebrow">رحلة قصيرة · محطات عملية</div><h1>اكتشف مواقع الذكاء الاصطناعي</h1><p>كل محطة تفتح لك بابًا جديدًا: اسأل، ابحث، خطّط، صمّم، ثم جرّب بنفسك. اختر المحطة التي تناسب حاجتك وانطلق.</p><button class="start" onclick="go(1)">ابدأ الرحلة <span>←</span></button></div><div class="art" aria-hidden="true"><div class="sun"></div><div class="path"></div><span class="pin p1">💬</span><span class="pin p2">🔎</span><span class="pin p3">🎨</span></div></section>
-<div class="intro">💡 <b>قبل أن تبدأ:</b> مواقع الذكاء الاصطناعي تتطور باستمرار، وقد تتطلب بعض الميزات تسجيل الدخول أو تكون محدودة في الخطة المجانية. تحقّق من المعلومات المهمة قبل اعتمادها.</div>
-<main class="layout"><nav class="side" aria-label="محطات الرحلة"><h3>محطات الرحلة</h3><button class="stop active" onclick="go(0)"><span class="num">⌂</span> خريطة الرحلة</button><button class="stop" onclick="go(1)"><span class="num">١</span> محطة المحادثة</button><button class="stop" onclick="go(2)"><span class="num">٢</span> محطة البحث</button><button class="stop" onclick="go(3)"><span class="num">٣</span> محطة التعليم</button><button class="stop" onclick="go(4)"><span class="num">٤</span> محطة الإبداع</button><button class="stop" onclick="go(5)"><span class="num">٥</span> محطة التنظيم</button><button class="stop" onclick="go(6)"><span class="num">🏁</span> تحدّي المستكشف</button></nav>
-<div class="content">
-<section class="station active"><div class="kicker">خريطة الرحلة</div><h2>وش تحتاج تسوي اليوم؟</h2><p class="lead">اختر من القائمة، أو تابع المحطات بالتسلسل. في كل محطة بتتعرف على أدوات مناسبة ومتى تستخدمها.</p><div class="tip">رحلتك مو سباق؛ خذ من كل محطة الأداة الأقرب لمهمتك، وجرّبها بسؤال واضح.</div><div class="cards"><div class="card"><span class="icon">💬</span><h3>أكتب وأفكر</h3><p>أفكار، صياغة، تلخيص، وتخطيط.</p><span class="tag">ابدأ بمحطة المحادثة</span></div><div class="card"><span class="icon">🔎</span><h3>أبحث وأتحقق</h3><p>معلومات حديثة ومصادر يمكن مراجعتها.</p><span class="tag">ابدأ بمحطة البحث</span></div><div class="card"><span class="icon">🎨</span><h3>أصمم وأعرض</h3><p>صور، تصاميم، وعروض تقديمية.</p><span class="tag">ابدأ بمحطة الإبداع</span></div></div><div class="navrow"><button class="prev" disabled>السابق</button><button class="next" onclick="go(1)">المحطة التالية ←</button></div></section>
-<section class="station"><div class="kicker">المحطة ١ · مساعدك في التفكير والكتابة</div><h2>ابدأ حوارًا يقرّبك من فكرتك</h2><p class="lead">مساعدات المحادثة تساعد في توليد الأفكار، شرح المفاهيم، إعداد مسودة أولى، ومراجعة النصوص.</p><div class="cards"><article class="card"><span class="icon">🟢</span><h3>ChatGPT</h3><p>للمحادثة، الكتابة، التعلّم، تحليل الأفكار وإنجاز مهام متنوعة.</p><span class="tag">مساعد متعدد الاستخدامات</span><a class="visit" href="https://chatgpt.com" target="_blank" rel="noopener">زيارة الموقع ↗</a></article><article class="card"><span class="icon">💠</span><h3>Gemini</h3><p>مساعد Google للمحادثة والتعلّم والعمل، مع تكاملات مرتبطة بخدمات Google بحسب الإتاحة.</p><span class="tag">محادثة ومساعدة يومية</span><a class="visit" href="https://gemini.google.com" target="_blank" rel="noopener">زيارة الموقع ↗</a></article><article class="card"><span class="icon">🟠</span><h3>Claude</h3><p>مساعد للكتابة وتحليل النصوص الطويلة والعمل على الأفكار وصياغتها.</p><span class="tag">كتابة وتحليل</span><a class="visit" href="https://claude.ai" target="_blank" rel="noopener">زيارة الموقع ↗</a></article></div><div class="tip"><b>جرّب هذا الطلب:</b> «اقترح لي ثلاث أفكار لنشاط تعلّمي عن [الموضوع] لطلاب [الصف]، مع هدف واضح وخطوات مختصرة».</div><p class="small">نصيحة: اذكر الهدف والجمهور والسياق والشكل المطلوب، ثم راجع الإجابة وعدّلها.</p><div class="navrow"><button class="prev" onclick="go(0)">→ خريطة الرحلة</button><button class="next" onclick="go(2)">إلى محطة البحث ←</button></div></section>
-<section class="station"><div class="kicker">المحطة ٢ · البحث والاستكشاف</div><h2>خلّ البحث يوصلك للمصدر</h2><p class="lead">أدوات البحث المدعومة بالذكاء الاصطناعي تلخّص صفحات ومصادر، وتساعدك على بدء الاستكشاف. ارجع دائمًا للمصدر الأصلي.</p><div class="cards"><article class="card"><span class="icon">🔍</span><h3>Perplexity</h3><p>محرك إجابات يبحث في الويب ويعرض إجابات موجزة مع إحالات للمصادر.</p><span class="tag">بحث ومصادر</span><a class="visit" href="https://www.perplexity.ai" target="_blank" rel="noopener">زيارة الموقع ↗</a></article><article class="card"><span class="icon">📚</span><h3>NotebookLM</h3><p>يساعدك على استكشاف المواد التي تضيفها، وتلخيصها، وطرح أسئلة حولها.</p><span class="tag">بحث في ملفاتك</span><a class="visit" href="https://notebooklm.google.com" target="_blank" rel="noopener">زيارة الموقع ↗</a></article><article class="card"><span class="icon">🧭</span><h3>Google AI / Gemini</h3><p>استكشف أدوات Google للذكاء الاصطناعي، واستخدم Gemini لبدء أسئلتك البحثية.</p><span class="tag">استكشاف وتعلّم</span><a class="visit" href="https://ai.google/" target="_blank" rel="noopener">زيارة الموقع ↗</a></article></div><div class="tip"><b>تذكّر:</b> اطلب من الأداة روابط مباشرة، ثم افتح المصدر وتأكد من تاريخ النشر وموثوقية الجهة.</div><div class="navrow"><button class="prev" onclick="go(1)">→ محطة المحادثة</button><button class="next" onclick="go(3)">إلى محطة التعليم ←</button></div></section>
-<section class="station"><div class="kicker">المحطة ٣ · التعليم والتخطيط</div><h2>من فكرة إلى تجربة تعليمية</h2><p class="lead">استخدم الأدوات لصياغة أهداف وأنشطة وأسئلة، ثم أضف خبرتك ومعرفتك بطلابك ومنهجك.</p><div class="cards"><article class="card"><span class="icon">🟢</span><h3>ChatGPT</h3><p>يساعد على إعداد مسودات خطط الدروس، الأنشطة، الأسئلة، ومعايير النجاح.</p><span class="tag">تخطيط وصياغة</span><a class="visit" href="https://chatgpt.com" target="_blank" rel="noopener">جرّب الأداة ↗</a></article><article class="card"><span class="icon">📓</span><h3>NotebookLM</h3><p>نظّم مصادر الدرس واطرح أسئلة عليها لتكوين ملخص أو دليل مراجعة.</p><span class="tag">العمل على المصادر</span><a class="visit" href="https://notebooklm.google.com" target="_blank" rel="noopener">جرّب الأداة ↗</a></article><article class="card"><span class="icon">🧩</span><h3>Diffit</h3><p>أداة تعليمية تساعد المعلمين على تكييف النصوص والمواد لمستويات مختلفة.</p><span class="tag">تكييف موارد تعليمية</span><a class="visit" href="https://diffit.me" target="_blank" rel="noopener">زيارة الموقع ↗</a></article></div><div class="tip"><b>تحدّي المحطة:</b> حوّل موضوعًا من منهجك إلى نشاط قصير، واطلب نسخة بمستويين مختلفين ثم راجع ملاءمتها.</div><div class="navrow"><button class="prev" onclick="go(2)">→ محطة البحث</button><button class="next" onclick="go(4)">إلى محطة الإبداع ←</button></div></section>
-<section class="station"><div class="kicker">المحطة ٤ · التصميم والإنتاج</div><h2>أعطِ فكرتك شكلًا يلفت الانتباه</h2><p class="lead">من تصميم عرض إلى إنشاء صورة أو مادة مرئية؛ صف الفكرة بوضوح ثم حرّر الناتج بنفسك.</p><div class="cards"><article class="card"><span class="icon">🎨</span><h3>Canva AI</h3><p>ميزات ذكاء اصطناعي داخل Canva تساعد في التصميم والكتابة وإنشاء مواد مرئية.</p><span class="tag">تصميم ومحتوى</span><a class="visit" href="https://www.canva.com/canva-ai/" target="_blank" rel="noopener">زيارة الموقع ↗</a></article><article class="card"><span class="icon">🖼️</span><h3>Adobe Firefly</h3><p>أدوات إبداعية من Adobe لتوليد الصور وتحرير المحتوى المرئي.</p><span class="tag">صور وتحرير</span><a class="visit" href="https://firefly.adobe.com" target="_blank" rel="noopener">زيارة الموقع ↗</a></article><article class="card"><span class="icon">📊</span><h3>Gamma</h3><p>يساعد على إنشاء عروض ومحتوى بصري من فكرة أو نص أولي.</p><span class="tag">عروض تقديمية</span><a class="visit" href="https://gamma.app" target="_blank" rel="noopener">زيارة الموقع ↗</a></article></div><div class="tip"><b>جرّب هذا الوصف:</b> «صمّم ملصقًا تعليميًا مبسطًا عن [الموضوع] لطلاب [الصف]، بألوان هادئة، وعناوين عربية واضحة».</div><div class="navrow"><button class="prev" onclick="go(3)">→ محطة التعليم</button><button class="next" onclick="go(5)">إلى محطة التنظيم ←</button></div></section>
-<section class="station"><div class="kicker">المحطة ٥ · تنظيم العمل والإنتاجية</div><h2>رتّب خطواتك وخلّ العمل أوضح</h2><p class="lead">بعض الأدوات تساعد على تحويل الفكرة إلى مخطط، أو تنظيم المعرفة في مساحة عمل واحدة.</p><div class="cards"><article class="card"><span class="icon">🧠</span><h3>Notion AI</h3><p>يساعد داخل مساحة Notion على تلخيص الملاحظات وصياغتها وتنظيمها.</p><span class="tag">ملاحظات وتنظيم</span><a class="visit" href="https://www.notion.so/product/ai" target="_blank" rel="noopener">زيارة الموقع ↗</a></article><article class="card"><span class="icon">🗂️</span><h3>Microsoft Copilot</h3><p>مساعد Microsoft للكتابة والتلخيص والإنتاجية، وتختلف الميزات حسب الحساب والخطة.</p><span class="tag">مساعدة وإنتاجية</span><a class="visit" href="https://copilot.microsoft.com" target="_blank" rel="noopener">زيارة الموقع ↗</a></article><article class="card"><span class="icon">✨</span><h3>Gamma</h3><p>حوّل الأفكار إلى مسودة عرض أو مستند بصري، ثم راجع التسلسل والمعلومات.</p><span class="tag">تخطيط وعروض</span><a class="visit" href="https://gamma.app" target="_blank" rel="noopener">زيارة الموقع ↗</a></article></div><div class="tip"><b>قاعدة الاستخدام الواعي:</b> لا تضع بيانات شخصية أو سرية في أي أداة، وتحقق من سياسة الخصوصية وشروط الاستخدام.</div><div class="navrow"><button class="prev" onclick="go(4)">→ محطة الإبداع</button><button class="next" onclick="go(6)">إلى التحدّي الختامي ←</button></div></section>
-<section class="station"><div class="kicker">المحطة ٦ · تحدّي المستكشف</div><h2>اختر الأداة الأقرب للمهمة</h2><p class="lead">وصلت لنهاية الرحلة! اختبر اختيارك، وبعدها خذ فكرة واحدة للتطبيق.</p><div class="quiz"><h3>تريدين إجابة بحثية موجزة مع روابط للمصادر. من أين تبدئين؟</h3><div class="choices"><button class="choice" onclick="answer(this,false)">Canva AI</button><button class="choice" onclick="answer(this,true)">Perplexity</button><button class="choice" onclick="answer(this,false)">Adobe Firefly</button></div><p class="feedback" id="feedback" aria-live="polite"></p></div><div class="finish" id="finish"><div class="medal">🏅</div><h3>أحسنتِ! أتممتِ الرحلة</h3><p>اختاري مهمة صغيرة، جرّبي أداة واحدة، وراجعي الناتج قبل استخدامه أو مشاركته.</p><button class="next" onclick="go(0)">العودة إلى خريطة الرحلة</button></div><p class="foot">هذا الدليل للتعريف المبدئي؛ أسماء الخدمات وميزاتها وإتاحتها قد تتغير بمرور الوقت.</p><div class="navrow"><button class="prev" onclick="go(5)">→ محطة التنظيم</button><button class="next" onclick="go(0)">العودة للخريطة ←</button></div></section>
-</div></main>
+<header class="hero"><div class="wrap">
+<div class="meta">مهرجان العلوم والتقنية · د. هيفاء الدوسري · 120 دقيقة عن بُعد</div>
+<h1>الذكاء الاصطناعي مساعدًا في تصميم الدروس</h1>
+<div class="motto">«الذكاء الطبيعي يقود الذكاء الاصطناعي»</div>
+<div class="route" id="route"><span class="bar" id="bar"></span></div>
+<div class="prog" id="prog"></div>
+</div></header>
+<nav class="jump scroll" aria-label="أقسام الدليل">
+<a href="#s1">1 اختيار الأداة</a><a href="#s2">2 صياغة الأمر</a><a href="#s3">3 أنتج وقارن</a><a href="#s4">4 تقييم المخرج</a><a href="#s5">5 حسّن وتبادل</a><a href="#s6">6 الاستخدام المسؤول</a><a href="tools.html">مواقع الذكاء الاصطناعي</a><a href="#wall">حائط المخرجات</a><a href="#sum">ملخص منتجي</a>
+</nav>
+<main>
+<section>
+<div class="card"><h3 style="margin-top:0">قبل أن تبدأ</h3>
+<p>اختر درسًا حقيقيًا من مقررك، وجهّز صفحاته (PDF أو صور). ستعمل عليه في المحطات الست حتى تخرج بنشاط صفي أو ورقة عمل جاهزة للتطبيق. ما تكتبه هنا يُحفظ في متصفحك، ويُجمع لك تلقائيًا في <a href="#sum">ملخص منتجي</a>.</p>
+<div class="two"><div><label for="name">اسمك</label><input type="text" id="name" class="f"></div><div><label for="subj0">مادتك وصفّك</label><input type="text" id="subj0" class="f" placeholder="مثال: علوم – الثاني المتوسط"></div></div></div>
+</section>
+
+<section id="s1"><span class="tag">المحطة 1 · 20 دقيقة</span><h2>اختيار الأداة</h2>
+<div class="goal">الهدف: تختار أداة الذكاء الاصطناعي المناسبة لمهمة التصميم التدريسية، وتبرّر اختيارك تربويًا.</div>
+<p>لا توجد «أفضل أداة» مطلقًا، بل أداة مناسبة لهدف محدد ومهمة محددة وطلاب محددين. وحسب إطار TPACK تظهر قيمة التقنية حين تتكامل مع معرفتك بالمحتوى وبطريقة تدريسه.</p>
+<div class="cp" style="background:var(--soft);border-color:transparent"><p><b>رحلة بين مواقع الذكاء الاصطناعي:</b> تعرّف على أدوات المحادثة والبحث والتعليم والتصميم والتنظيم، ومتى تستخدم كلًّا منها.</p><a class="b" style="text-decoration:none;display:inline-flex;align-items:center;flex:none" href="tools.html">ابدأ الرحلة</a></div>
+<details><summary>ستة أسئلة قبل اختيار الأداة</summary><ul>
+<li><b>الهدف:</b> ما الذي سيتعلمه الطالب من هذا المخرج؟</li><li><b>الدقة:</b> هل تحتاج المهمة مطابقة دقيقة للكتاب؟</li><li><b>اللغة:</b> هل تُحسن الأداة الفصحى المناسبة لعمر الطلاب؟</li><li><b>البيانات:</b> هل تتطلب إدخال بيانات طلاب؟ أعد الصياغة بدونها.</li><li><b>الإتاحة:</b> هل الأداة متاحة بحساب المدرسة أو الوزارة؟</li><li><b>التعلم:</b> هل تُبقي الجهد الذهني على الطالب؟</li></ul></details>
+<div class="card task"><h3>النشاط 1: اقترح أداة لكل مهمة مع المبرر</h3>
+<table class="stack"><thead><tr><th>المهمة</th><th>نوع الأداة</th><th>المبرر</th></tr></thead><tbody id="t1"></tbody></table>
+<p id="m1hint" style="color:var(--mut);font-size:14.5px;margin-top:12px">يظهر نموذج الإجابة هنا بعد أن تختار نوع الأداة وتكتب المبرر للمهام الثلاث.</p>
+<div id="m1" hidden style="margin-top:14px"><h3 style="color:var(--ok);margin-top:0">نموذج الإجابة: قارن به اختيارك</h3><table class="stack"><thead><tr><th>المهمة</th><th>الأنسب</th><th>المبرر</th></tr></thead><tbody>
+<tr><td>إعداد أسئلة من الكتاب</td><td>مبنية على مصادر المعلم</td><td>الأسئلة يجب أن تطابق المنهج، والإحالة إلى الصفحات تسهّل التحقق.</td></tr>
+<tr><td>تبسيط نص لطالب متعثر</td><td>تعليمية متخصصة، أو محادثة عامة مع نص الكتاب</td><td>تكييف اللغة دون تغيير المفهوم، وقرار من يحتاج النسخة المبسطة للمعلم.</td></tr>
+<tr><td>مسابقة سريعة للمراجعة</td><td>تعليمية متخصصة في الاختبارات التفاعلية</td><td>تغذية راجعة فورية، بشرط مراجعة الأسئلة قبل النشر.</td></tr></tbody></table></div>
+</div>
+<button class="b ghost done-btn" data-done="1">أنهيت المحطة 1</button>
+</section>
+
+<section id="s2"><span class="tag">المحطة 2 · 30 دقيقة</span><h2>صياغة الأمر</h2>
+<div class="goal">الهدف: تصوغ أمرًا نصيًا منظّمًا لدرس من مقررك يتضمن الدور والسياق، والمهمة، والمعايير، والمصدر.</div>
+<p><b>ابدأ بالهدف ومعيار النجاح قبل طلب النشاط</b> (التصميم العكسي): ما الذي ينبغي أن يستطيعه الطالب؟ بماذا ستعرف أنه تعلّم؟ ثم أي نشاط يوصله إلى ذلك؟</p>
+<details><summary>مكونات الأمر الجيد السبعة</summary><table class="stack"><thead><tr><th>المكوّن</th><th>لماذا؟</th></tr></thead><tbody>
+<tr><td>الدور</td><td>يوجّه الأداة إلى منظور المتخصص ومستواه</td></tr><tr><td>السياق</td><td>يمنع الأداة من التخمين: المعرفة السابقة، عدد الطلاب، الموارد</td></tr><tr><td>المهمة</td><td>يحدد نوع المخرج ومدته</td></tr><tr><td>المعايير</td><td>نوع النشاط، مستويات بلوم، نسخة داعمة</td></tr><tr><td>المصدر</td><td>يربط المخرج بالمنهج: صفحات الدرس فقط</td></tr><tr><td>شكل المخرج</td><td>جدول: السؤال، الإجابة، المستوى المعرفي</td></tr><tr><td>الختام</td><td>«فكّر بعمق، واطرح عليّ أسئلتك قبل أن تبدأ»</td></tr></tbody></table></details>
+<div class="card task"><h3>النشاط 2: ابنِ أمرك من درس حقيقي</h3>
+<p>املأ الحقول، فيتكوّن الأمر تحتها تلقائيًا. انسخه وأدخله في الأداة مع صفحات الدرس.</p>
+<div class="two">
+<div><label for="p_sub">المادة</label><input type="text" id="p_sub" class="f"></div>
+<div><label for="p_gr">الصف</label><input type="text" id="p_gr" class="f"></div>
+<div><label for="p_top">موضوع الدرس</label><input type="text" id="p_top" class="f"></div>
+<div><label for="p_type">نوع المخرج</label><select id="p_type" class="f"><option>ورقة عمل</option><option>نشاطًا صفيًا</option></select></div>
+<div><label for="p_min">المدة بالدقائق</label><input type="number" id="p_min" class="f" min="5" max="45" placeholder="15"></div>
+<div><label for="p_act">نوع النشاط</label><select id="p_act" class="f"><option>تفاعلي</option><option>بنائي</option></select></div>
+<div><label for="p_fmt">شكل المخرج</label><select id="p_fmt" class="f"><option>صفحة HTML تفاعلية</option><option>مستند PDF</option><option>عرض تقديمي</option><option>ملف Word</option><option>جدول نصي</option></select></div>
+</div>
+<label for="p_goal">هدف الدرس (بصيغة «أستطيع أن...»)</label><input type="text" id="p_goal" class="f">
+<label for="p_crit">معيار النجاح</label><input type="text" id="p_crit" class="f">
+<div class="two">
+<div><label for="p_prior">المعرفة السابقة</label><input type="text" id="p_prior" class="f"></div>
+<div><label for="p_cls">خصائص الصف (العدد وتفاوت المستويات، بلا أسماء)</label><input type="text" id="p_cls" class="f"></div>
+</div>
+<label for="p_res">الموارد المتاحة فعلًا</label><input type="text" id="p_res" class="f" placeholder="مثال: جهاز عرض واحد، أوراق، لا أجهزة للطلاب">
+<div class="warn" id="pwarn" hidden><b>تنبيه الخصوصية:</b> يبدو أنك كتبت اسمًا أو درجة. صِف الصف وصفًا عامًا فقط.</div>
+<pre class="pr" id="prompt"></pre>
+<div class="row"><button class="b" data-copy="prompt">نسخ الأمر</button><span style="color:var(--mut);font-size:14px">الأقواس [ ] تعني حقلًا لم يُملأ بعد.</span></div>
+<p id="htmlnote" style="color:var(--mut);font-size:14.5px">لمعاينة صفحة HTML: فعّل خاصية Canvas في Gemini أو Artifacts في Claude، أو احفظ الشيفرة في ملف ينتهي بـ ‎.html وافتحه في المتصفح.</p>
+</div>
+<details><summary>أخطاء شائعة في الصياغة</summary><ul>
+<li>أمر غامض بلا هدف أو صف أو مدة ← حدّد الثلاثة.</li><li>كل شيء في إدخال واحد طويل ← أدخل السياق أولًا، ثم تعليمات المخرج.</li><li>اختصارات محلية ← اكتب المصطلحات كاملة.</li><li>إغفال الموارد ← اذكر المتاح فعلًا، وإلا افترضت الأداة أجهزة لكل طالب.</li><li>أسماء الطلاب أو درجاتهم ← وصف عام فقط.</li></ul></details>
+<button class="b ghost done-btn" data-done="2">أنهيت المحطة 2</button>
+</section>
+
+<section id="s3"><span class="tag">المحطة 3 · 15 دقيقة</span><h2>أنتج وقارن</h2>
+<div class="goal">الهدف: تُنتج بالأداة نشاطًا صفيًا أو ورقة عمل، وتقارن بين مخرجين بمعايير تربوية لا بالانطباع العام.</div>
+<p>أدخل الأمر نفسه في أداتين، أو في الأداة نفسها مرتين في محادثة جديدة. تذكّر: <b>الأمر نفسه لا يعني النتيجة نفسها</b>؛ فالنموذج يتوقع الكلمة الأكثر احتمالًا، وقد يكتب معلومة خاطئة بلغة واثقة.</p>
+<div class="card task"><h3>النشاط 3: أي المسودتين أقرب إلى هدفك؟</h3>
+<table class="stack"><thead><tr><th>المعيار</th><th>السؤال</th><th>الأفضل</th></tr></thead><tbody id="t3"></tbody></table>
+<label for="c_same">هل حصلت على النتيجة نفسها؟ ماذا اختلف؟</label><textarea id="c_same" class="f"></textarea>
+<label for="c_pick">أيهما تعتمد؟ ولماذا؟</label><textarea id="c_pick" class="f"></textarea>
+<div class="score" id="c_res"></div>
+<div class="row"><button class="b" id="exp3">نسخ المقارنة صورة</button><a class="b acc" style="text-decoration:none;display:inline-flex;align-items:center" href="https://padlet.com/haifafahad08/padlet-s0260a6hu1qd7yzzw15w" target="_blank" rel="noopener">فتح حائط التقييم</a><span style="color:var(--mut);font-size:14px">انسخ الصورة، ثم افتح حائط التقييم واضغط + والصقها.</span></div>
+</div>
+<button class="b ghost done-btn" data-done="3">أنهيت المحطة 3</button>
+</section>
+
+<section id="s4"><span class="tag">المحطة 4 · 20 دقيقة</span><h2>تقييم المخرج</h2>
+<div class="goal">الهدف: تقيّم المسودة وفق سلّم تقدير يشمل الدقة العلمية، وسلامة الصياغة، والملاءمة للطلاب.</div>
+<div class="warn"><b>احذر:</b> قد يولّد النموذج محتوى سلسًا ومقنعًا لكنه غير صحيح. لا تُقبل مسودة نهائية دون مراجعة وتدقيق وتعديل. والآيات والأحاديث تؤخذ من المصادر المعتمدة لا من الأداة.</div>
+<div class="card task"><h3>النشاط 4: استمارة التقييم (سلّم التقدير)</h3>
+<p>احكم على كل معيار، واكتب دليلك من المسودة نفسها.</p>
+<div id="rub"></div>
+<div class="score" id="r_score"></div><div class="meter"><span id="r_bar" style="width:0"></span></div>
+<p id="r_gaps" style="color:var(--mut)"></p>
+<div class="row"><button class="b" id="exp">نسخ الاستمارة صورة</button><a class="b acc" style="text-decoration:none;display:inline-flex;align-items:center" href="https://padlet.com/haifafahad08/padlet-s0260a6hu1qd7yzzw15w" target="_blank" rel="noopener">فتح حائط التقييم</a><span style="color:var(--mut);font-size:14px">انسخ الصورة، ثم افتح حائط التقييم واضغط + والصقها.</span></div>
+</div>
+<details><summary>قواعد فحص الأسئلة الموضوعية</summary><ul>
+<li>كل سؤال يقيس فكرة واحدة مهمة مرتبطة بالهدف.</li><li>أعد صياغة لغة الكتاب حتى لا يقيس السؤال الحفظ.</li><li>إجابة صحيحة واحدة بلا جدال.</li><li>بدائل خاطئة من أخطاء الطلاب الشائعة.</li><li>تجنّب «جميع ما سبق» والنفي غير المبرز.</li><li>بدائل متقاربة الطول لا تلمّح للإجابة.</li></ul></details>
+<button class="b ghost done-btn" data-done="4">أنهيت المحطة 4</button>
+</section>
+
+<section id="s5"><span class="tag">المحطة 5 · 25 دقيقة</span><h2>حسّن وتبادل</h2>
+<div class="goal">الهدف: تعدّل المسودة في ضوء خبرتك والتغذية الراجعة من زميلك.</div>
+<div class="grid3">
+<div class="mini"><b>تعدّل بنفسك</b>حين يكون التعديل صغيرًا أو يحتاج معرفة بطلابك، مثل تغيير مثال.</div>
+<div class="mini"><b>تكتب طلب تعديل</b>حين يكون واسعًا وواضحًا. سمِّ الفجوة وحدّد المطلوب بدل «حسّنها».</div>
+<div class="mini"><b>تحذف الجزء</b>حين لا يخدم الهدف أصلًا، مهما بدا جذابًا.</div>
+</div>
+<div class="card task"><h3>النشاط 5: شارك مخرجك وعلّق على مخرج زميل</h3>
+<h3 style="margin-top:.4em">1. شارك صورة مخرجك بعد التعديل</h3>
+<label for="f_mine">ما الذي عدّلته في المسودة بعد التقييم؟</label><textarea id="f_mine" class="f"></textarea>
+<ol class="steps"><li>خذ لقطة شاشة لمخرج الدرس بعد تعديله (بلا أسماء طلاب).</li><li>انسخ وصف المنشور، ثم افتح الحائط واضغط <b>+</b> وارفع الصورة والصق الوصف.</li></ol>
+<div class="row"><button class="b" data-copy="cap">نسخ وصف المنشور</button><a class="b acc" style="text-decoration:none;display:inline-flex;align-items:center" href="https://padlet.com/embed/s02608n141rdv7zxp7rv" target="_blank" rel="noopener">فتح الحائط</a></div>
+<h3>2. علّق على مخرج زميل</h3>
+<p>اختر منشور زميل على الحائط، واقرأ مخرجه بعين الطالب وحلّ سؤالين منه. ثم اكتب تعليقًا فيه نقطة قوة محددة ونقطة تحسين واحدة قابلة للتنفيذ، ووجّهه إلى المخرج لا إلى صاحبه.</p>
+<div class="two"><div><label for="f_peer">اسم زميلك</label><input type="text" id="f_peer" class="f"></div>
+<div><label for="f_crit">المعيار الذي تتصل به نقطة التحسين</label><select id="f_crit" class="f"><option>الدقة العلمية</option><option>المواءمة</option><option>الملاءمة للطلاب</option><option>الانخراط</option><option>التمايز</option><option>قابلية التنفيذ</option><option>الاستخدام المسؤول</option></select></div></div>
+<label for="f_str">نقطة القوة</label><input type="text" id="f_str" class="f" placeholder="مثال: الأسئلة الستة موزعة فعلًا على مستويات بلوم">
+<label for="f_note">نقطة التحسين</label><input type="text" id="f_note" class="f" placeholder="مثال: البدائل في السؤال الثاني بعيدة عن أخطاء الطلاب الشائعة">
+<pre class="pr" id="cmt"></pre>
+<div class="row"><button class="b" data-copy="cmt">نسخ التعليق</button><span style="color:var(--mut);font-size:14px">الصقه في خانة التعليق أسفل منشور زميلك.</span></div>
+<h3>3. ماذا ستفعل بتعليق زميلك على منشورك؟</h3>
+<label for="f_do">التعديل الذي سأنفذه (أو مبرر إبقاء ما كتبت)</label><textarea id="f_do" class="f"></textarea>
+</div>
+<button class="b ghost done-btn" data-done="5">أنهيت المحطة 5</button>
+</section>
+
+<section id="s6"><span class="tag">المحطة 6 · 15 دقيقة</span><h2>الاستخدام المسؤول</h2>
+<div class="goal">الهدف: تلتزم قواعد الخصوصية والتحقق والشفافية وحقوق الملكية في أثناء إعداد مادتك.</div>
+<p>يقوم الدليل الإرشادي لوزارة التعليم وسدايا (يناير 2025) على ستة مبادئ: الاستخدام المسؤول، الخصوصية وأمن البيانات، الرفاه والبعد الإنساني، العدالة وإمكانية الوصول، الشفافية والمساءلة، التعلم المستمر والتغذية الراجعة.</p>
+<div class="card"><h3 style="margin-top:0">خمس قواعد في كل استخدام</h3><ol>
+<li><b>الخصوصية:</b> لا أسماء أو صور أو درجات أو بيانات شخصية للطلاب في أي أداة.</li><li><b>التحقق:</b> لا يصل محتوى مولّد إلى الطلاب قبل مطابقته بالكتاب.</li><li><b>الشفافية:</b> أشير إلى استعانتي بالأداة حين يناسب ذلك.</li><li><b>الحقوق:</b> أحترم الملكية الفكرية للنصوص والصور المرفوعة والمولّدة.</li><li><b>القرار للمعلم:</b> الأداة مساعد لا مرجع، والمسؤولية عن المخرج لي.</li></ol></div>
+<div class="card task"><h3>النشاط 6: لو وفّرت عليك الأداة ساعة تحضير كاملة...</h3>
+<label for="r_in">ما الذي لا يجب أن تُدخله فيها؟</label><textarea id="r_in" class="f"></textarea>
+<label for="r_out">وما الذي لا تأخذه منها إلى طلابك دون تفكير؟</label><textarea id="r_out" class="f"></textarea>
+<label for="r_my">ضوابطي الشخصية الثلاثة (ابدأ كل سطر بـ«أنا لا...» أو «أنا دائمًا...»)</label><textarea id="r_my" class="f" style="min-height:110px"></textarea>
+</div>
+<button class="b ghost done-btn" data-done="6">أنهيت المحطة 6</button>
+</section>
+
+<section id="wall"><span class="tag">شارك منتجك</span><h2>حائط مخرجات الورشة</h2>
+<p>شارك صورة مخرجك النهائي مع زملائك على حائط Padlet.</p>
+<ol class="steps"><li>خذ لقطة شاشة لنشاطك أو ورقة عملك بعد التحسين (تأكد أنها بلا أسماء طلاب).</li><li>انسخ وصف المنشور من الزر أدناه.</li><li>افتح الحائط، واضغط زر <b>+</b>، وارفع الصورة، والصق الوصف.</li></ol>
+<pre class="pr" id="cap"></pre>
+<div class="row"><button class="b" data-copy="cap">نسخ وصف المنشور</button><a class="b acc" style="text-decoration:none;display:inline-flex;align-items:center" href="https://padlet.com/embed/s02608n141rdv7zxp7rv" target="_blank" rel="noopener">فتح الحائط ورفع الصورة</a></div>
+</section>
+
+<section id="sum"><span class="tag">الخلاصة</span><h2>ملخص منتجي</h2>
+<p>يُجمع هنا كل ما كتبته في المحطات. انسخه واحفظه في ملاحظاتك.</p>
+<pre class="pr" id="summary"></pre>
+<div class="row"><button class="b" data-copy="summary">نسخ الملخص</button><button class="b ghost" id="clear">مسح كل إجاباتي</button></div>
+<div id="confirm" class="warn" hidden style="margin-top:10px">سيُمسح كل ما كتبته في هذه الصفحة. <button class="b acc" id="yes" style="margin-inline-start:8px">نعم، امسح</button> <button class="b ghost" id="no">تراجع</button></div>
+<div class="card"><h3 style="margin-top:0">ثلاث رسائل نخرج بها</h3><ol>
+<li>المخرج الجيد يصنعه معلم يعرف ماذا يطلب، ولماذا يطلبه، وكيف يحكم عليه.</li><li>مسودة الأداة نقطة انطلاق لا منتج نهائي: قيّمها بمعيار، ثم حسّنها.</li><li>القرار والمسؤولية للمعلم: خصوصية، وتحقق، وشفافية، وحفظ للحقوق.</li></ol></div>
+</section>
+</main>
+<footer>دليل المتدرب · ورشة «الذكاء الاصطناعي مساعدًا في تصميم الدروس»</footer>
+<div class="ov" id="ov" hidden role="dialog" aria-modal="true" aria-label="صورة الاستمارة"><div class="box">
+<img id="ovimg" alt="استمارة التقييم صورةً">
+<p>إن لم تُنسخ الصورة تلقائيًا فاضغط «نسخ الصورة». ولحفظها: انقر عليها بزر الفأرة الأيمن واختر «حفظ الصورة باسم»، أو اضغط عليها مطولًا في الجوال.</p>
+<div class="row"><button class="b" id="cpimg">نسخ الصورة</button><a class="b ghost" id="dl" download="استمارة-التقييم.png" style="text-decoration:none;display:inline-flex;align-items:center">تنزيل</a><button class="b ghost" id="ovx">إغلاق</button></div></div></div>
+<div class="toast" id="toast" role="status">نُسخ</div>
 <script>
-const names=['خريطة الرحلة','المحادثة','البحث','التعليم','الإبداع','التنظيم','التحدّي'];let current=0;const sections=[...document.querySelectorAll('.station')],stops=[...document.querySelectorAll('.stop')];function go(i){current=i;sections.forEach((s,n)=>s.classList.toggle('active',n===i));stops.forEach((s,n)=>s.classList.toggle('active',n===i));const pct=i===0?0:Math.round(i/6*100);document.getElementById('fill').style.width=pct+'%';document.getElementById('progressText').textContent=i===0?'بداية الرحلة':'المحطة '+i+' من 6 · '+names[i];document.getElementById('progressNum').textContent=pct+'%';document.querySelector('.layout').scrollIntoView({behavior:'smooth',block:'start'});}function answer(btn,ok){document.querySelectorAll('.choice').forEach(b=>{b.disabled=true;if(b===btn)b.classList.add(ok?'correct':'wrong')});const f=document.getElementById('feedback');f.textContent=ok?'إجابة موفقة! Perplexity يعرض إجابات مع إحالات للمصادر.':'جرّبي مرة ثانية بعد مراجعة محطة البحث.';if(ok)document.getElementById('finish').classList.add('show');else setTimeout(()=>{document.querySelectorAll('.choice').forEach(b=>{b.disabled=false;b.classList.remove('wrong')});f.textContent=''},1500)}
+{
+const $=s=>document.querySelector(s);
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const KEY='ai-lesson-guide-v1';
+let S={};try{S=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){S={}}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const stations=['اختيار الأداة','صياغة الأمر','أنتج وقارن','تقييم المخرج','حسّن وتبادل','الاستخدام المسؤول'];
+const mins=[20,30,15,20,25,15];
+$('#route').insertAdjacentHTML('beforeend',stations.map((t,i)=>`<button class="stop" data-go="s${i+1}" id="st${i+1}"><i>${i+1}</i><b>${t}</b><small>${mins[i]} دقيقة</small></button>`).join(''));
+const tasks=['إعداد أسئلة من الكتاب المدرسي','تبسيط نص لطالب متعثر','تصميم مسابقة سريعة للمراجعة'];
+const tools=['اختر نوع الأداة','محادثة عامة','مبنية على مصادري','تعليمية متخصصة'];
+$('#t1').innerHTML=tasks.map((t,i)=>`<tr><td>${t}</td><td><select id="a1_${i}" class="f" aria-label="نوع الأداة">${tools.map(o=>`<option>${o}</option>`).join('')}</select></td><td><textarea id="a1w_${i}" class="f" aria-label="المبرر" style="min-height:48px"></textarea></td></tr>`).join('');
+const cmp=[['المطابقة للمنهج','أيهما أقرب إلى محتوى الكتاب ومصطلحاته؟'],['المواءمة مع الهدف','أيهما يقيس معيار النجاح فعلًا؟'],['نوع النشاط','أيهما يبقي الجهد الذهني على الطالب؟'],['مستوى الأسئلة','أيهما التزم بالتوزيع على مستويات بلوم؟'],['اللغة والسياق','أيهما أسلم لغةً وأقرب إلى بيئة الطالب؟'],['قابلية التنفيذ','أيهما يُنفَّذ بالوقت والموارد المتاحة؟']];
+$('#t3').innerHTML=cmp.map((c,i)=>`<tr><td><b>${c[0]}</b></td><td>${c[1]}</td><td><div class="opt">${['أ','ب','متساويان'].map(v=>`<label><input type="radio" name="c${i}" value="${v}" class="f">${v}</label>`).join('')}</div></td></tr>`).join('');
+const rub=['الدقة العلمية: كل معلومة مطابقة للكتاب، بلا تعميمات أو أرقام مجهولة المصدر','المواءمة: النشاط والأسئلة تقيس هدف الدرس ومعيار النجاح','الملاءمة للطلاب: لغة مناسبة للعمر، أمثلة محلية، زمن واقعي','الانخراط: النشاط بنائي أو تفاعلي، والجهد الذهني على الطالب','التمايز: دعم محدد للمتعثر وتحدٍّ للمتقدم','قابلية التنفيذ: بالموارد المتاحة فعلًا في المدرسة','الاستخدام المسؤول: لا بيانات شخصية، وحقوق المحتوى محفوظة'];
+$('#rub').innerHTML=rub.map((r,i)=>{const[h,d]=r.split(': ');return`<div class="crit"><div><b>${i+1}. ${h}</b><div class="cd">${d}</div></div><div class="opt">${['متحقق','يحتاج إلى تحسين'].map(v=>`<label><input type="radio" name="r${i}" value="${v}" class="f">${v}</label>`).join('')}</div><input type="text" id="rn${i}" class="f ev" aria-label="الدليل من المسودة" placeholder="الدليل من المسودة"></div>`}).join('');
+const fixes=[['أسئلة تذكّر كثيرة','أعد كتابة السؤالين [رقمي السؤالين] ليتطلبا تحليلًا أو تبريرًا، في موقف جديد لم يرد في الكتاب.'],['بدائل ضعيفة','استبدل البدائل الخاطئة بأخطاء شائعة عند الطلاب في هذا المفهوم، واجعلها متقاربة الطول.'],['معلومة غير موثقة','من أين جاءت هذه المعلومة؟ أشر إلى موضعها في الصفحات المرفقة، أو احذفها.'],['نشاط استقبالي','حوّل النشاط إلى نشاط تفاعلي يتبادل فيه الطلاب الشرح ويدافعون عن آرائهم.'],['غياب التمايز','أضف نسخة داعمة بسقالات، ومهمة تحدٍّ للمتقدمين.'],['أمثلة غير محلية','استبدل الأمثلة بأمثلة من البيئة السعودية والمنطقة الشرقية.'],['زمن غير واقعي','أعد توزيع الزمن ليكون المجموع [المدة] دقيقة، مع خمس دقائق احتياطًا.']];
+const ex2='تصرّف بوصفك معلم علوم متميزًا للصف الثاني المتوسط في المملكة. أعدّ ورقة عمل جماعية تفاعلية مدتها 15 دقيقة عن مصادر الطاقة، فيها ستة أسئلة موزعة على مستويات بلوم ونسخة داعمة. استند إلى صفحات الدرس المرفقة فقط، واطرح عليّ أسئلتك قبل أن تبدأ.';
+const FMT={
+'صفحة HTML تفاعلية':'شكل المخرج: صفحة HTML تفاعلية واحدة مكتملة في ملف واحد (HTML وCSS وJavaScript)، باتجاه من اليمين إلى اليسار وخط عربي واضح، تعمل على الحاسب والجوال دون الاعتماد على مصادر خارجية. تعرض الصفحة تعليمات النشاط، والنسخة الداعمة، ومهمة التحدي، والأسئلة الستة يجيب عنها الطالب داخل الصفحة مع تغذية راجعة فورية لكل إجابة، وزر لإظهار الإجابة النموذجية بعد المحاولة. وأضف في آخرها قسمًا مطويًا للمعلم فيه جدول: السؤال، الإجابة، المستوى المعرفي.',
+'مستند PDF':'شكل المخرج: مستند PDF جاهز للطباعة بمقاس A4، باتجاه من اليمين إلى اليسار وخط عربي واضح لا يقل عن 12 نقطة. الصفحة الأولى للطالب: العنوان، وخانات الاسم والصف، وتعليمات النشاط، والأسئلة الستة مع مساحة كافية للإجابة. ثم صفحة للنسخة الداعمة ومهمة التحدي. وفي صفحة منفصلة أخيرة للمعلم جدول: السؤال، الإجابة، المستوى المعرفي.',
+'عرض تقديمي':'شكل المخرج: عرض تقديمي من 8 إلى 10 شرائح، باتجاه من اليمين إلى اليسار، بنص قليل وخط كبير مقروء في الصف. الشرائح: العنوان وهدف الدرس، ثم تعليمات النشاط، ثم سؤال واحد في كل شريحة، ثم شريحة للنسخة الداعمة وأخرى لمهمة التحدي. وضع الإجابة النموذجية والمستوى المعرفي لكل سؤال في ملاحظات المتحدث لا على الشريحة.',
+'ملف Word':'شكل المخرج: ملف Word (‎.docx) قابل للتعديل، باتجاه من اليمين إلى اليسار وخط عربي واضح، بعناوين منسّقة. يحوي: ورقة الطالب (التعليمات والأسئلة الستة مع مساحة للإجابة)، ثم النسخة الداعمة، ثم مهمة التحدي، ثم قسمًا للمعلم بعد فاصل صفحة فيه جدول: السؤال، الإجابة، المستوى المعرفي.',
+'جدول نصي':'شكل المخرج: نظّم الأسئلة في جدول: السؤال، الإجابة، المستوى المعرفي.'};
+const NOTE={
+'صفحة HTML تفاعلية':'لمعاينة صفحة HTML: فعّل خاصية Canvas في Gemini أو Artifacts في Claude، أو احفظ الشيفرة في ملف ينتهي بـ ‎.html وافتحه في المتصفح.',
+'مستند PDF':'إن لم تُنشئ الأداة ملف PDF مباشرة، فانسخ المخرج إلى Word أو Google Docs وصدّره PDF.',
+'عرض تقديمي':'Gemini في Google Slides وCopilot في PowerPoint يُنشئان الشرائح مباشرة. وفي أداة محادثة عامة اطلب الشرائح نصًا ثم انقلها، أو استخدم Canva.',
+'ملف Word':'إن لم تُنشئ الأداة ملف ‎.docx مباشرة، فانسخ المخرج إلى Word واضبط الاتجاه من اليمين إلى اليسار.'};
+const v=(k,ph)=>(S[k]||'').trim()||`[${ph}]`;
+const val=k=>(S[k]||'').trim();
+function buildPrompt(){
+return `تصرّف بوصفك معلمًا متميزًا لمادة ${v('p_sub','المادة')} للصف ${v('p_gr','الصف')} في المملكة العربية السعودية. أعدّ ${S.p_type||'ورقة عمل'} مدته ${v('p_min','المدة')} دقيقة عن درس ${v('p_top','الموضوع')}.
+
+السياق: هدف الدرس: ${v('p_goal','الهدف')}. معيار النجاح: ${v('p_crit','معيار النجاح')}. المعرفة السابقة: ${v('p_prior','المعرفة السابقة')}. نوع النشاط: ${S.p_act||'تفاعلي'}. خصائص الصف: ${v('p_cls','العدد وتفاوت المستويات')}. الموارد المتاحة: ${v('p_res','الموارد')}.
+
+المطلوب: (1) تعليمات النشاط للطالب بلغة تناسب عمره. (2) نسخة داعمة بسقالات، ومهمة تحدٍّ للمتقدمين. (3) ستة أسئلة تقويم: اثنان للتذكر والفهم، واثنان للتطبيق، واثنان للتحليل أو التقويم، مع الإجابة النموذجية والمستوى المعرفي لكل سؤال. اجعل البدائل الخاطئة من أخطاء الطلاب الشائعة، ولا تستخدم "جميع ما سبق".
+
+${FMT[S.p_fmt||'صفحة HTML تفاعلية']||FMT['صفحة HTML تفاعلية']}
+
+استند إلى صفحات الدرس المرفقة فقط، ولا تضف أرقامًا غير موجودة فيها، واستخدم أمثلة من البيئة السعودية، واكتب بالعربية الفصحى. فكّر بعمق، وقبل أن تبدأ اطرح عليّ الأسئلة التي تحتاجها.`}
+function render(){
+$('#prompt').textContent=buildPrompt();
+{const n=NOTE[S.p_fmt||'صفحة HTML تفاعلية'];$('#htmlnote').hidden=!n;$('#htmlnote').textContent=n||''}
+const a1n=tasks.filter((t,i)=>S['a1_'+i]&&S['a1_'+i]!==tools[0]&&val('a1w_'+i)).length;
+$('#m1').hidden=a1n<3;$('#m1hint').hidden=a1n===3;
+$('#m1hint').textContent=`يظهر نموذج الإجابة هنا بعد أن تختار نوع الأداة وتكتب المبرر للمهام الثلاث (أجبت عن ${a1n} من 3).`;
+$('#pwarn').hidden=!/(درج[ةت]|اسم|الطالب\s+[اأإ][^\s]+\s|\d{2,}\s*\/\s*\d{2,})/.test(val('p_cls')+' '+val('p_res')+' '+val('p_prior'));
+const cs=cmp.map((c,i)=>S['c'+i]).filter(Boolean);const a=cs.filter(x=>x==='أ').length,b=cs.filter(x=>x==='ب').length;
+$('#c_res').textContent=cs.length?`المسودة أ: ${a} · المسودة ب: ${b} · متساويان: ${cs.length-a-b} (من ${cs.length} معايير مُحكَّمة)`:'';
+const rs=rub.map((r,i)=>S['r'+i]);const ok=rs.filter(x=>x==='متحقق').length;const gaps=rub.filter((r,i)=>rs[i]==='يحتاج إلى تحسين').map(r=>r.split(':')[0]);
+$('#r_score').textContent=`${ok} من 7 معايير متحققة`;$('#r_bar').style.width=(ok/7*100)+'%';
+$('#r_gaps').textContent=gaps.length?`فجوات للمحطة 5: ${gaps.join('، ')}`:(rs.filter(Boolean).length?'':'احكم على كل معيار لترى الفجوات هنا.');
+const subj=val('p_sub')||val('subj0');
+$('#cmt').textContent=`${val('f_peer')?val('f_peer')+'، ':''}نقطة قوة: ${val('f_str')||'[نقطة القوة]'}\nنقطة تحسين (${S.f_crit||'الدقة العلمية'}): ${val('f_note')||'[نقطة التحسين]'}`;
+$('#cap').textContent=`الاسم: ${val('name')||'—'}\nالمادة والصف: ${[subj,val('p_gr')].filter(Boolean).join(' – ')||'—'}\nالدرس: ${val('p_top')||'—'}\nأبرز تعديل أجريته على مسودة الأداة: ${val('f_mine')||'—'}`;
+const done=[1,2,3,4,5,6].filter(i=>S['done'+i]);
+done.length;for(let i=1;i<=6;i++){$('#st'+i).classList.toggle('done',!!S['done'+i]);const btn=document.querySelector(`[data-done="${i}"]`);btn.textContent=S['done'+i]?`✓ أُنجزت المحطة ${i}`:`أنهيت المحطة ${i}`;btn.classList.toggle('ghost',!S['done'+i])}
+$('#bar').style.width=(done.length?Math.max(...done)-1:0)/5*84+'%';
+$('#prog').textContent=done.length===6?'أنجزت المحطات الست، ومنتجك جاهز. شاركه على الحائط.':`أنجزت ${done.length} من 6 محطات`;
+const L=[];
+L.push(`دليل المتدرب – الذكاء الاصطناعي مساعدًا في تصميم الدروس`,`الاسم: ${val('name')||'—'} | ${val('subj0')||''}`,'',`المحطة 1 – اختيار الأداة:`);
+tasks.forEach((t,i)=>L.push(`• ${t}: ${S['a1_'+i]&&S['a1_'+i]!==tools[0]?S['a1_'+i]:'—'} – ${val('a1w_'+i)||''}`));
+L.push('',`المحطة 2 – الأمر النصي:`,buildPrompt(),'',`المحطة 3 – المقارنة:`);
+cmp.forEach((c,i)=>L.push(`• ${c[0]}: ${S['c'+i]||'—'}`));L.push(`النتيجة نفسها؟ ${val('c_same')||'—'}`,`أعتمد: ${val('c_pick')||'—'}`,'',`المحطة 4 – سلّم التقدير (${ok} من 7):`);
+rub.forEach((r,i)=>L.push(`• ${r.split(':')[0]}: ${S['r'+i]||'—'}${val('rn'+i)?' – '+val('rn'+i):''}`));
+L.push('',`المحطة 5 – التحسين والتبادل:`,`عدّلت: ${val('f_mine')||'—'}`,`تعليقي على مخرج ${val('f_peer')||'زميلي'}: نقطة قوة: ${val('f_str')||'—'} | نقطة تحسين (${S.f_crit||'الدقة العلمية'}): ${val('f_note')||'—'}`,`سأنفذ: ${val('f_do')||'—'}`,'',`المحطة 6 – الاستخدام المسؤول:`,`لا أُدخل: ${val('r_in')||'—'}`,`لا آخذ دون تفكير: ${val('r_out')||'—'}`,`ضوابطي: ${val('r_my')||'—'}`);
+$('#summary').textContent=L.join('\n');
+}
+function load(){document.querySelectorAll('.f').forEach(el=>{if(el.type==='radio'){el.checked=S[el.name]===el.value}else if(S[el.id]!=null){el.value=S[el.id]}})}
+document.addEventListener('input',e=>{const el=e.target;if(!el.classList.contains('f'))return;if(el.type==='radio')S[el.name]=el.value;else S[el.id]=el.value;save();render()});
+document.addEventListener('change',e=>{const el=e.target;if(el.classList&&el.classList.contains('f')&&el.tagName==='SELECT'){S[el.id]=el.value;save();render()}});
+let tt;const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('on'),1600)};
+async function copy(text){try{await navigator.clipboard.writeText(text);toast('نُسخ ✓');return}catch(e){}
+try{const ta=document.createElement('textarea');ta.value=text;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();const ok=document.execCommand('copy');ta.remove();toast(ok?'نُسخ ✓':'حدّد النص وانسخه يدويًا')}catch(e){toast('حدّد النص وانسخه يدويًا')}}
+document.addEventListener('click',e=>{
+const c=e.target.closest('[data-copy]');if(c){const k=c.dataset.copy;copy(k==='ex2'?ex2:$('#'+k).textContent.replace(/^«|»$/g,''));return}
+const d=e.target.closest('[data-done]');if(d){const k='done'+d.dataset.done;S[k]=!S[k];save();render();return}
+const g=e.target.closest('[data-go]');if(g){document.getElementById(g.dataset.go).scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}
+});
+$('#clear').onclick=()=>{$('#confirm').hidden=false};$('#no').onclick=()=>{$('#confirm').hidden=true};
+$('#yes').onclick=()=>{S={};save();document.querySelectorAll('.f').forEach(el=>{if(el.type==='radio')el.checked=false;else if(el.tagName==='SELECT')el.selectedIndex=0;else el.value=''});$('#confirm').hidden=true;render();toast('مُسحت الإجابات')};
+const rr=(c,x,y,w,h,r)=>{c.beginPath();c.moveTo(x+r,y);c.arcTo(x+w,y,x+w,y+h,r);c.arcTo(x+w,y+h,x,y+h,r);c.arcTo(x,y+h,x,y,r);c.arcTo(x,y,x+w,y,r);c.closePath()};
+const wrapT=(c,t,w)=>{const out=[];let line='';for(const wd of String(t).split(/\s+/)){const tr=line?line+' '+wd:wd;if(c.measureText(tr).width>w&&line){out.push(line);line=wd}else line=tr}if(line)out.push(line);return out.length?out:['']};
+let cv=null;
+const FF='"IBM Plex Sans Arabic",Tahoma,sans-serif',FH='"Readex Pro","IBM Plex Sans Arabic",Tahoma,sans-serif';
+const PILL={'متحقق':['#e3f4ea','#1d7a4c'],'يحتاج إلى تحسين':['#fdebe3','#b54a12'],'أ':['#e6f1f3','#0d5c6b'],'ب':['#fff1d6','#8a5a00'],'متساويان':['#eef1f3','#4a5660']};
+function card(o){
+const W=1000,P=40,sc=2,xR=W-P,G=24;
+const c0=document.createElement('canvas').getContext('2d');c0.direction='rtl';
+const X=[];let x=xR;o.cols.forEach(col=>{X.push(x);x-=col.w+G});
+const fit=(cell,w)=>{const r={t:[],s:[],p:cell.pill};if(cell.pill)return r;if(cell.t){c0.font=`600 18px ${FH}`;r.t=wrapT(c0,cell.t,w)}if(cell.s){c0.font=`15px ${FF}`;r.s=wrapT(c0,cell.s,w)}if(cell.x!=null){c0.font=`15px ${FF}`;r.s=wrapT(c0,cell.x||'—',w);r.plain=1}return r};
+const rows=o.rows.map(rw=>{const cs=rw.map((cell,k)=>fit(cell,o.cols[k].w));const hh=Math.max(...cs.map(q=>q.p?36:q.t.length*26+q.s.length*23));return{cs,h:hh+28}});
+c0.font=`15px ${FF}`;const notes=(o.notes||[]).map(n=>({l:n[0],v:wrapT(c0,n[1]||'—',W-2*P)}));
+const foot=o.foot?wrapT(c0,o.foot,W-2*P):[];
+const HT=130+100+(o.frac!=null?80:50)+46+rows.reduce((a,r)=>a+r.h,0)+16+notes.reduce((a,n)=>a+30+n.v.length*24+10,0)+foot.length*24+30+70;
+cv=document.createElement('canvas');cv.width=W*sc;cv.height=HT*sc;const c=cv.getContext('2d');c.scale(sc,sc);c.direction='rtl';c.textBaseline='top';c.textAlign='right';
+c.fillStyle='#fff';c.fillRect(0,0,W,HT);c.fillStyle='#0d5c6b';c.fillRect(0,0,W,130);c.fillStyle='#ff5a36';c.fillRect(0,126,W,4);
+c.fillStyle='#fff';c.font=`700 30px ${FH}`;c.fillText(o.title,xR,32);c.font=`16px ${FF}`;c.globalAlpha=.85;c.fillText('ورشة «الذكاء الاصطناعي مساعدًا في تصميم الدروس» · مهرجان العلوم والتقنية',xR,82);c.globalAlpha=1;
+let y=154;const info=[['الاسم',val('name')||'—'],['المادة والصف',[val('p_sub')||val('subj0'),val('p_gr')].filter(Boolean).join(' – ')||'—'],['الدرس',val('p_top')||'—'],['التاريخ',new Date().toLocaleDateString('ar-SA')]];
+const iw=(W-2*P)/4;info.forEach((it,k)=>{const ix=xR-k*iw;c.fillStyle='#5a6872';c.font=`14px ${FF}`;c.fillText(it[0],ix,y);c.fillStyle='#14202a';c.font=`600 17px ${FH}`;let t=it[1];while(c.measureText(t).width>iw-16&&t.length>3)t=t.slice(0,-2);if(t!==it[1])t+='…';c.fillText(t,ix,y+24)});
+y+=100;c.fillStyle='#14202a';c.font=`700 22px ${FH}`;c.fillText(o.score,xR,y);
+if(o.frac!=null){c.fillStyle='#dfe4e8';rr(c,P,y+40,W-2*P,10,5);c.fill();if(o.frac>0){c.fillStyle='#1d7a4c';const bw=(W-2*P)*o.frac;rr(c,xR-bw,y+40,bw,10,5);c.fill()}}
+y+=(o.frac!=null?80:50);c.fillStyle='#e6f1f3';c.fillRect(P,y,W-2*P,40);c.fillStyle='#0d5c6b';c.font=`600 15px ${FH}`;o.cols.forEach((col,k)=>c.fillText(col.l,X[k]-(k?0:10),y+11));y+=46;
+rows.forEach(r=>{r.cs.forEach((q,k)=>{const cx=X[k]-(k?0:10);let yy=y+14;
+if(q.p){const col=PILL[q.p]||['#eef1f3','#6b7780'];c.font=`600 15px ${FH}`;const pw=c.measureText(q.p).width+28;c.fillStyle=col[0];rr(c,X[k]-pw,y+12,pw,32,16);c.fill();c.fillStyle=col[1];c.fillText(q.p,X[k]-14,y+19);return}
+c.fillStyle='#14202a';c.font=`600 18px ${FH}`;q.t.forEach(l=>{c.fillText(l,cx,yy);yy+=26});c.fillStyle=q.plain?'#14202a':'#5a6872';c.font=`15px ${FF}`;if(q.plain)yy+=2;q.s.forEach(l=>{c.fillText(l,cx,yy);yy+=23})});
+y+=r.h;c.fillStyle='#dfe4e8';c.fillRect(P,y-1,W-2*P,1)});
+y+=16;notes.forEach(n=>{c.fillStyle='#0d5c6b';c.font=`600 16px ${FH}`;c.fillText(n.l,xR,y);y+=30;c.fillStyle='#14202a';c.font=`15px ${FF}`;n.v.forEach(l=>{c.fillText(l,xR,y);y+=24});y+=10});
+c.fillStyle=o.footc||'#14202a';c.font=`15px ${FF}`;foot.forEach(l=>{c.fillText(l,xR,y);y+=24});
+c.fillStyle='#0d5c6b';c.fillRect(0,HT-56,W,56);c.fillStyle='#fff';c.font=`600 16px ${FH}`;c.textAlign='center';c.fillText('«الذكاء الطبيعي يقود الذكاء الاصطناعي»',W/2,HT-38);
+return cv}
+function rubCard(){const rs=rub.map((r,i)=>S['r'+i]);const ok=rs.filter(x=>x==='متحقق').length;const gaps=rub.filter((r,i)=>rs[i]==='يحتاج إلى تحسين').map(r=>r.split(':')[0]);
+return card({title:'استمارة تقييم مخرج الذكاء الاصطناعي',score:`${ok} من 7 معايير متحققة`,frac:ok/7,cols:[{l:'المعيار',w:360},{l:'الحكم',w:150},{l:'الدليل من المسودة',w:298}],
+rows:rub.map((r,i)=>{const[hh,d]=r.split(': ');return[{t:`${i+1}. ${hh}`,s:d},{pill:S['r'+i]||'لم يُحكم'},{x:val('rn'+i)}]}),
+foot:gaps.length?'فجوات للتحسين: '+gaps.join('، '):'لا فجوات محددة.',footc:gaps.length?'#b54a12':'#1d7a4c'})}
+function cmpCard(){const cs=cmp.map((x,i)=>S['c'+i]).filter(Boolean);const a=cs.filter(x=>x==='أ').length,b=cs.filter(x=>x==='ب').length;
+return card({title:'مقارنة مخرجين: أي المسودتين أقرب إلى هدفي؟',score:`المسودة أ: ${a} · المسودة ب: ${b} · متساويان: ${cs.length-a-b}`,cols:[{l:'المعيار',w:230},{l:'السؤال',w:420},{l:'الأفضل',w:110}],
+rows:cmp.map((x,i)=>[{t:x[0]},{x:x[1]},{pill:S['c'+i]||'لم يُحكم'}]),notes:[['هل حصلت على النتيجة نفسها؟ ماذا اختلف؟',val('c_same')],['أيهما أعتمد؟ ولماذا؟',val('c_pick')]]})}
+function share(make){
+const pr=(async()=>{try{await document.fonts.ready}catch(e){}return make()})();
+let copied=false;
+try{const item=new ClipboardItem({'image/png':pr.then(c=>new Promise(r=>c.toBlob(r,'image/png')))});navigator.clipboard.write([item]).then(()=>{copied=true;toast('نُسخت الصورة ✓ الصقها في حائط التقييم')}).catch(()=>{})}catch(e){}
+pr.then(c=>{const url=c.toDataURL('image/png');$('#ovimg').src=url;$('#dl').href=url;$('#ov').hidden=false;$('#cpimg').focus()}).catch(()=>toast('تعذّر إنشاء الصورة'))}
+$('#exp').onclick=()=>share(rubCard);
+$('#exp3').onclick=()=>share(cmpCard);
+$('#ovx').onclick=()=>{$('#ov').hidden=true};
+$('#ov').addEventListener('click',e=>{if(e.target.id==='ov')$('#ov').hidden=true});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')$('#ov').hidden=true});
+$('#cpimg').onclick=async()=>{try{await navigator.clipboard.write([new ClipboardItem({'image/png':new Promise(r=>cv.toBlob(r,'image/png'))})]);toast('نُسخت الصورة ✓')}catch(e){toast('انقر على الصورة بزر الفأرة الأيمن وانسخها')}};
+load();render();
+}
 </script>
-</body></html>
+</body>
+</html>
